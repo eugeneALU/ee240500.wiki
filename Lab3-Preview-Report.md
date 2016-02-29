@@ -30,7 +30,7 @@
 
 * **Related parts of our lab**  
 
-    在實驗中會製作新的root file system，讓新的roofts還有OpenCV，並且利用CMake來cross-compiling。並在board上執行OpenCV的example。
+    在實驗中會製作新的root file system，讓新的roofts含有OpenCV，並且利用CMake來cross-compiling。並在board上執行OpenCV的example。
 
 * **Questions about the topic or our lab**
 
