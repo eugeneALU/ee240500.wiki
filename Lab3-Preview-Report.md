@@ -36,7 +36,7 @@
 
     1.上網查了很多關於CMake的知識，但我還是不懂它到底是甚麼，雖然LAB介紹裡有說是拿來"cross-platform compiling and test programs"，但我不懂何謂「用組態檔控制建構過程」，另外我上網查還有看到屬於它的語法，運算子、流程控制、變數...等介紹，但它不是一個工具程式嗎？如它的名子它不是一個「建置系統」嗎？我不理解這與「軟體開發工具」究竟有何異同，是只是別名嗎？還是還有其他差異。
    
-    2.在1-4(Modify Root Filesystem)實驗步驟中有提到"disk image file"，這跟平常所聽見的 image file 有何不同，中文上是叫「映像檔」嗎？
+    2.在1-4(Modify Root Filesystem)實驗步驟中有提到"disk image file"，這跟一般印象檔有不同嗎，還是只是儲存的位置不同的差別而已？
 
 ### reference 
 * http://leoncproblems.blogspot.tw/2014/12/linux-kernel-arm.html
