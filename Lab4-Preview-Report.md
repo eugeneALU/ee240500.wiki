@@ -21,3 +21,8 @@
 
     3.在1.2的最後，是把/mnt/rfs(主機) mount 到 /mnt/arm_root(板子)，所以在主機上建立新資料夾"ell"並編譯 helloworld.c 在板子上才會出現在/mnt/arm_root/ell之下，但為何在1.4裡/mnt/rfs(主機)又變成板子的 root directory(所以檔案才會變成出現在/ell) ,NFS exports是做什麼的？為何mount的結果會不一樣？
 
+### 參考資料
+* http://linux.vbird.org/linux_server/0330nfs.php
+* http://paching.myweb.hinet.net/lesson15.htm
+* https://zh.wikipedia.org/zh-tw/%E7%BD%91%E7%BB%9C%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F
+* https://zh.wikipedia.org/zh-tw/%E5%8A%A8%E6%80%81%E4%B8%BB%E6%9C%BA%E8%AE%BE%E7%BD%AE%E5%8D%8F%E8%AE%AE
