@@ -18,7 +18,7 @@
 * **Questions about the topic or our lab**
 
    * Q1：提到Git時有提到""distributed revision control",請問這是什麼概念？雖然我有看到相關介紹但還是不太了解跟我另外查到的"Centralized Version Control"有何不同？
-   * Q2：LAB步驟裡有提到"uImage-imx6q-nitrogen6x.dtb is the device tree blob"，什麼是device tree？
+   * Q2：LAB步驟裡有提到"uImage-imx6q-nitrogen6x.dtb is the device tree blob"，什麼是device tree blob？我發現這個檔案從一開始做kernel就有了只是我一直沒注意到，我一直以為只是kernel其中一部份沒有其他特別的。
    * Q3：實驗最後一步驟" Create a custom layer"，這部分是在做什麼？看起來跟在新的rfs下新增檔案差不多，但我不懂原理，也不懂為何這是一項Yocto重要的功能。
 
 ## reference
@@ -26,3 +26,5 @@
 * https://en.wikipedia.org/wiki/Git_%28software%29
 * https://en.wikipedia.org/wiki/Board_support_package
 * https://zh.wikipedia.org/zh-tw/BitBake
+* http://nathan-inlinux.blogspot.tw/2013/05/repo.html
+* http://imxcv.blogspot.tw/2014/02/building-opencv-24x-for-freescales-imx6.html
