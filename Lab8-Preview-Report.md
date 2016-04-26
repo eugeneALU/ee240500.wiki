@@ -18,6 +18,8 @@
 
 * **Questions about the topic or our lab**
    * Q1：在實驗中使用mknod時有用到"c"這個參數上網查還有看到"b"，請問兩者各代表什麼意思？其中有提到"special files" and "block files"的意思及功能又是什麼？
+   * Q2：雖然有看了關於"major number""minor number"的介紹但我還是不太懂，他們算是一種協定嗎？是每台電腦都一樣還是隨機給定的？
+   * Q3：為何實驗中第一次給 "dmesg | tail -n 4" 只印出一行而第二次卻變成印出四行？我覺得應該都是要是四行吧。
 
 ##  GPIO and I2C
 
@@ -37,3 +39,5 @@
 * http://www.suse.url.tw/sles10/lesson3.htm#48
 * https://zh.wikipedia.org/zh-tw/%E9%A9%B1%E5%8A%A8%E7%A8%8B%E5%BA%8F
 * https://zh.wikipedia.org/wiki/GPIO
+* http://linux.vbird.org/linux_basic/redhat6.1/linux_06command.php
+* http://linux.vbird.org/linux_basic/0230filesystem.php
