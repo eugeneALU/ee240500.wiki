@@ -18,3 +18,5 @@
 1. 另外，雖然能偵測出手指但有時也會因為些許雜訊，導致偵測出來手指與真實位置有些誤差，有時也會偵測到其他非手指的點，只要這些點進到框格內一樣會對車子造成影響。我無法挑出單一一定是手指的點。我能做到的優化只有一次只接受一個指令，所以只要手指先進入了某個框格來對車子發出指令，這樣不管其他點如何都不會改變車子目前的狀態，直到原先的點移開。以此來減少錯誤的操控。
 
 ## Code
+[QT CPP](https://github.com/eugeneALU/ee240500/blob/16d3e785e55a77ac32c7e3891dc7d0dcebc3db96/embedded-final/QT%20.cpp/main.cpp)
+[propellar](https://github.com/eugeneALU/ee240500/blob/16d3e785e55a77ac32c7e3891dc7d0dcebc3db96/embedded-final/simpleide/final-servo.c)
