@@ -11,7 +11,8 @@
      1. 預設操作時手會很靠近鏡頭，所以找出影片中最大的邊緣，只對此塊區域(也就是手的位置)做處理
      1. 運用opencv 內部函數找出手指位置，顯示在畫面上
 1. 判斷點(手指)是否在預設的框格內，若有責判斷是哪塊，並經由xbee將控制訊息傳出至機器車上讓機器車依我們所操控來移動
-1. 另外，利用機器車上的超聲波距離感測器，若機器車距離前方障礙物小於20CM則無法再前進(以免撞到)，但仍然可以左右轉及後退。                    
+1. 另外，利用機器車上的超聲波距離感測器，若機器車距離前方障礙物小於20CM則無法再前進(以免撞到)，但仍然可以左右轉及後退。
+1. [展示影片(主機上執行)](https://www.youtube.com/watch?v=bdI94Z1mYqI)                    
  
 ## Defect
 1. 執行效果在主機上沒問題，但如果移到Nitrogen6X上則會畫面更新速度過慢，導致操作有困難，不過傳送訊息方面速度及車子的反應都還是一樣快。對於做到精細操作(能小幅度轉彎或前進)方面我有自信可以。
@@ -19,4 +20,5 @@
 
 ## Code
 [QT CPP](https://github.com/eugeneALU/ee240500/blob/16d3e785e55a77ac32c7e3891dc7d0dcebc3db96/embedded-final/QT%20.cpp/main.cpp)
+
 [propellar](https://github.com/eugeneALU/ee240500/blob/16d3e785e55a77ac32c7e3891dc7d0dcebc3db96/embedded-final/simpleide/final-servo.c)
